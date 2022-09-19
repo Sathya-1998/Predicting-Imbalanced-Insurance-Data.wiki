@@ -1,0 +1,9 @@
+The main goal of this project was to forecast and analyze the clients that are interested in automobile insurance. An accurate model of consumer interest in Vehicle Insurance may help a firm design its communication strategy to attract those clients and maximize its business model as well as revenue. K-Nearest Neighbors Classifier, Random Forest Classifier, Logistic Regression, and CART are some of the machine learning classification models we used to evaluate the aforementioned dataset.
+The K-Nearest Neighbors Classifier's accuracy is 0.83, based on the results and performance matrix, Random Forest Classifier accuracy is 0.84 when results and performance are taken into account. CART (Classification and Regression Tree) and logistic regression were employed in my third classification, yielding the following levels of accuracy: 
+Logistic Regression 0.8744303934670504 
+Train Accuracy: 0.8349688045546472 
+CART: 0.886991391055373 
+Train Accuracy: 0.8455180612096133
+By comparison with the other two classification models, the Classification and Regression Tree classifier achieves an accuracy of up to 88 percent. K-Nearest Neighbor Classifier, Random Forest Classifier, and Logistic Regression are some
+of the other classification models used, and they all aid in improving the machine learning model's performance and accuracy. We may deduce from the results above that K-Nearest Neighbor Classifier, Random Forest Classifier, Logistic Regression, and CART Classifier are the most effective classification models.
+K-Nearest Neighbor Classifier, Random Forest Classifier, and Logistic Regression all fail to accurately predict the result. CART, however, does better for those who are interested in purchasing automobile insurance, this article provides an answer. Improved risk assessment, budgeting, and customer forecasting are all made possible via the use of the categorization models described above.
