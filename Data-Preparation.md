@@ -1,0 +1,7 @@
+Class imbalance data analysis and how to overcome it, as well as categorical variables and categorical data encoding, numerical value data analysis and scaling, feature data analysis and feature extraction, are all covered in this section.
+Imbalanced Classification: This is an example of a classification issue where the known classes have a biased or skewed distribution of cases. If one example in the minority class represents hundreds, thousands, or millions of cases in the majority class or classes, the distribution may be somewhat skewed.
+Classifications with unequal numbers of instances offer a problem for predictive modelling since most machine learning algorithms for classification were created on the premise of an equal number of cases per class. Models with low prediction accuracy, especially for minorities, are the outcome of this. Typically, the minority class is more significant and so is more vulnerable to categorization mistakes for minorities than for the majority class. This is an issue. As a solution to this problem, the following strategies are employed:
+1. Changing Performance Metric
+2. Under Sampling of the Majority Class
+3. Over Sampling of the Minority Class
+4. SMOTE (Synthetic Minority Over-sampling Technique)
